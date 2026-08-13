@@ -1,0 +1,4 @@
+# Cloudflare Pages and Netlify: hand every client route back to the app with a
+# real 200, rather than the 404 that a static host would otherwise return.
+# GitHub Pages ignores this file and uses the generated 404.html instead.
+/*  /index.html  200
